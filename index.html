@@ -42,6 +42,7 @@
     h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 38px; margin: 0 0 8px; line-height: 1.2; }
     .role { margin: 0 0 16px; color: var(--muted); }
     .role a.cunef { color: #ff5700; font-weight: 600; }
+    .role .email { color: var(--text); user-select: all; }
     .links { margin: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 15px; }
 
     .about p { margin: 0 0 24px; }
@@ -58,6 +59,9 @@
     summary { cursor: pointer; color: var(--accent); font-size: 15px; width: fit-content; }
     details p { margin: 8px 0 0; font-size: 15.5px; color: #333a42; text-align: justify; hyphens: auto; }
 
+    .teach { margin: 0 0 18px; }
+    .teach .where { font-weight: 600; }
+    .muted { color: var(--muted); font-weight: 400; }
     footer { border-top: 1px solid var(--rule); margin-top: 24px; padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 
     @media (max-width: 600px) {
@@ -76,6 +80,7 @@
     <a class="name" href="./">Ozan Güler</a>
     <ul>
       <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
       <li><a href="https://drive.google.com/file/d/10R-MgXYZwk-g7Ca7qYU58RKlai6KLDgF/view?usp=sharing">CV</a></li>
     </ul>
   </div>
@@ -87,9 +92,8 @@
     <img src="photo.jpg" alt="Photo of Ozan Güler">
     <div>
       <h1>Ozan Güler</h1>
-      <p class="role">Assistant Professor, Department of Finance and Accounting<br><a class="cunef" href="https://www.cunef.edu/">CUNEF Universidad</a></p>
+      <p class="role">Assistant Professor, Department of Finance and Accounting<br><a class="cunef" href="https://www.cunef.edu/">CUNEF Universidad</a><br><span class="email">ozan.guler@cunef.edu</span></p>
       <p class="links">
-        <a href="mailto:ozan.guler@cunef.edu">ozan.guler@cunef.edu</a>
         <a href="https://drive.google.com/file/d/10R-MgXYZwk-g7Ca7qYU58RKlai6KLDgF/view?usp=sharing">Curriculum Vitae</a>
         <a href="https://scholar.google.com/citations?user=CtBziHUAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://www.linkedin.com/in/ozan-guler-65400ab0/">LinkedIn</a>
@@ -168,6 +172,32 @@
     <div class="paper">
       <span class="title">Misreporting and Guaranteed Loans</span>
       <div class="authors">with <a href="https://sites.google.com/view/daniel-db/research">Daniel Dejuan-Bitria</a>, <a href="https://mirceaepure.com/">Mircea Epure</a>, and <a href="https://www.bde.es/investigador/en/menu/people/research_staff_a/khametshin--dmitry.html">Dmitry Khametshin</a></div>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+
+    <div class="teach">
+      <div class="where">CUNEF Universidad</div>
+      <div>Financial Accounting (undergraduate), 2024–present</div>
+    </div>
+
+    <div class="teach">
+      <div class="where">KU Leuven and Ghent University</div>
+      <div>Master's thesis supervision, 2020–2022</div>
+    </div>
+
+    <div class="teach">
+      <div class="where">Ghent University <span class="muted">(teaching assistant)</span></div>
+      <div>Advanced Corporate Finance (graduate), 2020–2021</div>
+      <div>Research Project in Corporate Finance (graduate), 2020–2021</div>
+      <div>Financial Planning (graduate), 2019</div>
+    </div>
+
+    <div class="teach">
+      <div class="where">Universidad Carlos III de Madrid <span class="muted">(teaching assistant)</span></div>
+      <div>Financial Economics (undergraduate), 2017</div>
     </div>
   </section>
 
